@@ -5,7 +5,7 @@
 # Ojo con el costo: dos jobs significan dos runners, dos checkouts y dos
 # restores. Partir jobs se justifica cuando ganas paralelismo o cuando
 # necesitas condiciones distintas, no por estética.
-
+#
 name: 01 - CI
 
 on:
